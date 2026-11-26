@@ -2,6 +2,11 @@
 
 Änderungen am Aufbau des Repos. Änderungen an einzelnen Widgets stehen im jeweiligen `widgets/<widget-name>/CHANGELOG.md`.
 
+## 2026-11-26
+
+### Geändert
+- Widget **Nextcloud News** 1.4.0: Überschrift verlinkt zur News-App (Einstellung *News-URL*).
+
 ## 2026-11-12
 
 ### Hinzugefügt

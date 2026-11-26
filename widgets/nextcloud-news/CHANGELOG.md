@@ -5,6 +5,11 @@ Alle nennenswerten Änderungen an diesem Widget werden in dieser Datei dokumenti
 Das Format orientiert sich an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 die Versionierung an [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.4.0] – 2026-11-26
+
+### Hinzugefügt
+- Die Überschrift **„Nextcloud News“** ist ein Link zur News-App. Die Adresse steht in der neuen Einstellung **News-URL** (`newsUrl`). Bleibt sie leer, ist die Überschrift kein Link.
+
 ## [1.3.0] – 2026-11-12
 
 ### Geändert

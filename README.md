@@ -6,7 +6,7 @@ Eigene Widgets für das Dashboard [Homarr](https://homarr.dev), im Format `homar
 
 | Widget | Was es zeigt | Version |
 |---|---|---|
-| [Nextcloud News](widgets/nextcloud-news/) | Ungelesene Artikel aus Nextcloud News, direkt als gelesen markierbar | 1.2.1 |
+| [Nextcloud News](widgets/nextcloud-news/) | Ungelesene Artikel aus Nextcloud News, direkt als gelesen markierbar | 1.4.0 |
 | [Kopia Info](widgets/kopia-info/) | Status des Kopia-Backup-Servers: Repository, Quellen, letzter und nächster Snapshot | 1.0.0 |
 | [Karakeep](widgets/karakeep/) | Die neuesten Lesezeichen aus Karakeep | 1.0.0 |
 | [Claude Usage](widgets/claude-usage/) | Verbrauch des Claude-Abos: Session-, Wochen- und Modell-Limit, über Home Assistant | 1.0.0 |
@@ -17,6 +17,7 @@ Eigene Widgets für das Dashboard [Homarr](https://homarr.dev), im Format `homar
 - Die 20 neuesten ungelesenen Artikel mit Feed-Name, Titel und Autor. Favoriten haben ein ★.
 - Button **Gelesen** an jedem Artikel und **Angezeigte gelesen** für alle im Widget angezeigten Artikel.
 - Ein Klick auf den Titel öffnet den Artikel in einem neuen Tab.
+- Ein Klick auf die Überschrift öffnet die News-App der Nextcloud (Einstellung *News-URL*).
 
 Mehr Details und Anpassungen: [README des Widgets](widgets/nextcloud-news/README.md)
 
@@ -140,6 +141,8 @@ services:
 | Authentifizierung | *Basic* (Voreinstellung) |
 | Benutzername | Nextcloud-Benutzername |
 | Passwort | das App-Passwort |
+
+**In den Einstellungen der Kachel:** Unter *News-URL* die Adresse der News-App eintragen, z. B. `https://cloud.example.com/apps/news/`.
 
 **Gut zu wissen**
 

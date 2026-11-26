@@ -4,7 +4,7 @@
 
 Zeigt die **20 ältesten ungelesenen Artikel** aus der [Nextcloud-News-App](https://apps.nextcloud.com/apps/news) auf deinem Homarr-Board.
 
-**Datei:** [`nextcloud-news.json`](nextcloud-news.json) · **Version:** 1.2.1 · [Changelog](CHANGELOG.md)
+**Datei:** [`nextcloud-news.json`](nextcloud-news.json) · **Version:** 1.4.0 · [Changelog](CHANGELOG.md)
 
 ## Funktionen
 
@@ -12,6 +12,7 @@ Zeigt die **20 ältesten ungelesenen Artikel** aus der [Nextcloud-News-App](http
 - **Artikel öffnen:** Ein Klick auf den Titel öffnet den Artikel in einem neuen Tab.
 - **„Gelesen“** an jedem Eintrag: markiert den Artikel in Nextcloud als gelesen. Danach rückt automatisch der nächste ungelesene Artikel nach.
 - **„Angezeigte gelesen“** im Kopfbereich: markiert nach einer Rückfrage **nur die angezeigten** Artikel in Nextcloud als gelesen. Weitere ungelesene Artikel rücken danach nach.
+- **Überschrift als Link:** Ein Klick auf „Nextcloud News“ öffnet die News-App deiner Nextcloud in einem neuen Tab.
 - **Aktualisieren** über den Button im Kopfbereich.
 - **Robuste Anzeige:** Ladeanimation, Fehlermeldung bei Verbindungsproblemen und ein Hinweis, wenn alles gelesen ist.
 
@@ -42,8 +43,9 @@ Zeigt die **20 ältesten ungelesenen Artikel** aus der [Nextcloud-News-App](http
    - **Adresse** deiner Nextcloud, ohne `/` am Ende, z. B. `https://cloud.example.com`
    - **Benutzername** und **App-Passwort**
 3. **Aufs Board legen:** Das Widget wie jedes andere zu einem Board hinzufügen.
+4. **News-URL eintragen:** In den Einstellungen der Kachel unter **News-URL** die Adresse der News-App eintragen, z. B. `https://cloud.example.com/apps/news/`. Leer lassen, wenn die Überschrift kein Link sein soll.
 
-> **Warum keine Einstellung pro Kachel?** Aus Sicherheitsgründen dürfen Widget-Einstellungen bei Homarr eine Anfrage nicht an eine andere Adresse schicken. Die Adresse legst du deshalb einmal über *Quellen konfigurieren* fest, und sie gilt für alle Kacheln dieses Widgets. In der JSON-Datei steht nur der Platzhalter `https://nextcloud.example.com`.
+> **Warum wird die Adresse der Quelle nicht pro Kachel eingestellt?** Aus Sicherheitsgründen dürfen Widget-Einstellungen bei Homarr eine Anfrage nicht an eine andere Adresse schicken. Die Adresse legst du deshalb einmal über *Quellen konfigurieren* fest, und sie gilt für alle Kacheln dieses Widgets. In der JSON-Datei steht nur der Platzhalter `https://nextcloud.example.com`.
 
 ## Anpassen
 
