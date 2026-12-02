@@ -2,6 +2,11 @@
 
 Änderungen am Aufbau des Repos. Änderungen an einzelnen Widgets stehen im jeweiligen `widgets/<widget-name>/CHANGELOG.md`.
 
+## 2026-12-02
+
+### Hinzugefügt
+- [`CLAUDE.md`](CLAUDE.md) mit den Arbeitsregeln für das Repo.
+
 ## 2026-11-07
 
 ### Hinzugefügt
