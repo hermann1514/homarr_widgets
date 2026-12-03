@@ -10,6 +10,7 @@ Eigene Widgets für das Dashboard [Homarr](https://homarr.dev), im Format `homar
 | [Kopia Info](widgets/kopia-info/) | Status des Kopia-Backup-Servers: Repository, Quellen, letzter und nächster Snapshot | 1.0.0 |
 | [Karakeep](widgets/karakeep/) | Die neuesten Lesezeichen aus Karakeep | 1.0.0 |
 | [Claude Usage](widgets/claude-usage/) | Verbrauch des Claude-Abos: Session-, Wochen- und Modell-Limit, über Home Assistant | 1.0.0 |
+| [Music Assistant](widgets/music-assistant/) | Player steuern: Jetzt läuft, Suche, Playlists, Favoriten, Radio und Warteschlange | 1.1.1 |
 
 ### Nextcloud News
 
@@ -41,6 +42,13 @@ Mehr Details und Anpassungen: [README des Widgets](widgets/karakeep/README.md)
 - Extra Usage, wenn aktiviert, und Hinweis bei API-Fehlern.
 
 Mehr Details und Anpassungen: [README des Widgets](widgets/claude-usage/README.md)
+
+### Music Assistant
+
+- „Jetzt läuft“ mit Steuerung für Play/Pause, Zurück, Weiter, Stop und Lautstärke.
+- Suche, Playlists, Favoriten, Radio und die Warteschlange des gewählten Players.
+
+Mehr Details und Anpassungen: [README des Widgets](widgets/music-assistant/README.md)
 
 ## Widget importieren
 
@@ -166,6 +174,20 @@ Homarr kann die OAuth-Tokens von Anthropic nicht selbst erneuern. Deshalb holt d
 | Adresse | Adresse von Home Assistant ohne `/` am Ende, z. B. `https://homeassistant.example.com` |
 | Authentifizierung | *Bearer* (Voreinstellung) |
 | Token | das langlebige Zugangs-Token |
+
+### Music Assistant
+
+**In Music Assistant vorbereiten:** Version 2.7 oder neuer. Unter *Einstellungen → Profil → Long-lived access tokens* ein Token erstellen.
+
+**In Homarr unter *Quellen konfigurieren***
+
+| Feld | Wert |
+|---|---|
+| Adresse | Adresse von Music Assistant ohne `/` am Ende, z. B. `http://music-assistant.local:8095` |
+| Authentifizierung | *Bearer* (Voreinstellung) |
+| Token | das Token aus Music Assistant |
+
+Danach in den Einstellungen der Kachel den **Player** auswählen.
 
 ## Lizenz
 

@@ -2,6 +2,11 @@
 
 Änderungen am Aufbau des Repos. Änderungen an einzelnen Widgets stehen im jeweiligen `widgets/<widget-name>/CHANGELOG.md`.
 
+## 2026-12-03
+
+### Hinzugefügt
+- Widget **Music Assistant** in [`widgets/music-assistant/`](widgets/music-assistant/).
+
 ## 2026-12-02
 
 ### Hinzugefügt
