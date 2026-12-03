@@ -4,14 +4,14 @@
 
 Steuert einen Player von [Music Assistant](https://www.music-assistant.io) direkt von deinem Homarr-Board: Musik suchen, abspielen, pausieren, stoppen und die Warteschlange ansehen.
 
-**Datei:** [`music-assistant.json`](music-assistant.json) · **Version:** 1.1.2 · [Changelog](CHANGELOG.md)
+**Datei:** [`music-assistant.json`](music-assistant.json) · **Version:** 1.2.0 · [Changelog](CHANGELOG.md)
 
 ## Funktionen
 
 - **Jetzt läuft:** Cover, Titel, Interpret, Album, Status (spielt/pausiert/aus) und Lautstärke.
 - **Steuerung wie bei einem Player** in einer Zeile: ⏮ Zurück · ⏯ Play/Pause (wechselt zwischen Play und Pause) · ⏭ Weiter · ⏹ Stop · Lautsprecher − Leiser · Lautstärkebalken · Lautsprecher + Lauter · ⟳ Aktualisieren.
-- **Suche:** Titel, Alben, Künstler, Playlists und Radiosender in allen Music-Assistant-Quellen. ▶ spielt den Treffer sofort ab.
-- **Playlists, Favoriten, Radio:** Schnellzugriff auf die Bibliothek von Music Assistant, ebenfalls mit ▶.
+- **Suche:** Titel, Alben, Künstler, Playlists und Radiosender in allen Music-Assistant-Quellen. Ein Klick auf den Treffer spielt ihn sofort ab.
+- **Playlists, Favoriten, Radio:** Schnellzugriff auf die Bibliothek von Music Assistant. Playlists und Favoriten startet ▶, Radiosender ein Klick auf den Eintrag.
 - **Warteschlange:** der aktuelle Titel und die nächsten 10 Titel.
 
 ```text
@@ -24,8 +24,8 @@ Steuert einen Player von [Music Assistant](https://www.music-assistant.io) direk
 │ Suche | Playlists | Favoriten | Radio | Queue │
 │ [Titel, Album, Künstler …          ] [Suchen] │
 │ Titel                                         │
-│ [♪] Under Pressure   Queen, David Bowie   [▶] │
-│ [♪] Radio Ga Ga      Queen                [▶] │
+│ [♪] Under Pressure   Queen, David Bowie       │
+│ [♪] Radio Ga Ga      Queen                    │
 └───────────────────────────────────────────────┘
 ```
 
@@ -58,7 +58,7 @@ Für mehrere Player legst du das Widget mehrmals aufs Board, jeweils mit einem a
 |---|---|---|
 | Treffer pro Kategorie in der Suche | `requests.search.body.args.limit` | `8` |
 | Gesuchte Kategorien | `requests.search.body.args.media_types` | Titel, Alben, Künstler, Playlists, Radio |
-| Wie ▶ abspielt | `requests.playMedia.body.args.option`: `play` (sofort, Warteschlange bleibt), `replace` (Warteschlange ersetzen), `next` (als Nächstes), `add` (hinten anhängen) | `play` |
+| Wie ein Klick bzw. ▶ abspielt | `requests.playMedia.body.args.option`: `play` (sofort, Warteschlange bleibt), `replace` (Warteschlange ersetzen), `next` (als Nächstes), `add` (hinten anhängen) | `play` |
 | Länge der Warteschlange | `requests.queueItems.body.args.limit` | `10` |
 | Wer steuern darf | `permission` bei den Actions. `view` erlaubt es allen Board-Nutzern; ohne den Eintrag sind Bearbeitungsrechte nötig | `view` |
 

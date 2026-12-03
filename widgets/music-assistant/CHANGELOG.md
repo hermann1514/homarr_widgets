@@ -5,6 +5,11 @@ Alle nennenswerten Änderungen an diesem Widget werden in dieser Datei dokumenti
 Das Format orientiert sich an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 die Versionierung an [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.2.0] – 2026-12-03
+
+### Geändert
+- Suche und Radio: Ein Klick auf den Eintrag spielt ihn ab. Der Button *Abspielen* entfällt dort.
+
 ## [1.1.2] – 2026-12-03
 
 ### Behoben

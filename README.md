@@ -10,7 +10,7 @@ Eigene Widgets für das Dashboard [Homarr](https://homarr.dev), im Format `homar
 | [Kopia Info](widgets/kopia-info/) | Status des Kopia-Backup-Servers: Repository, Quellen, letzter und nächster Snapshot | 1.0.0 |
 | [Karakeep](widgets/karakeep/) | Die neuesten Lesezeichen aus Karakeep | 1.0.0 |
 | [Claude Usage](widgets/claude-usage/) | Verbrauch des Claude-Abos: Session-, Wochen- und Modell-Limit, über Home Assistant | 1.0.0 |
-| [Music Assistant](widgets/music-assistant/) | Player steuern: Jetzt läuft, Suche, Playlists, Favoriten, Radio und Warteschlange | 1.1.2 |
+| [Music Assistant](widgets/music-assistant/) | Player steuern: Jetzt läuft, Suche, Playlists, Favoriten, Radio und Warteschlange | 1.2.0 |
 
 ### Nextcloud News
 
