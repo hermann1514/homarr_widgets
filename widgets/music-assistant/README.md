@@ -4,7 +4,7 @@
 
 Steuert einen Player von [Music Assistant](https://www.music-assistant.io) direkt von deinem Homarr-Board: Musik suchen, abspielen, pausieren, stoppen und die Warteschlange ansehen.
 
-**Datei:** [`music-assistant.json`](music-assistant.json) · **Version:** 1.1.1 · [Changelog](CHANGELOG.md)
+**Datei:** [`music-assistant.json`](music-assistant.json) · **Version:** 1.1.2 · [Changelog](CHANGELOG.md)
 
 ## Funktionen
 
@@ -66,7 +66,7 @@ Für mehrere Player legst du das Widget mehrmals aufs Board, jeweils mit einem a
 
 - **Keine Live-Aktualisierung:** Homarr-Widgets können nur HTTP, nicht den WebSocket von Music Assistant. „Jetzt läuft“ aktualisiert sich nach jedem Klick auf einen Steuer-Button und über ⟳, aber nicht von selbst, wenn ein Titel wechselt.
 - **Suche erst nach Klick:** Damit nicht bei jedem Tastendruck gesucht wird, startet die Suche erst mit dem Button *Suchen*.
-- **Cover nur über `https://`:** Homarr blockiert Bilder über `http://`. Läuft Music Assistant nur per `http://` im LAN, fehlen die Cover von dort, und es erscheint ♪. Cover der Streamingdienste (meist `https://`) werden angezeigt. Damit alle Cover erscheinen, Music Assistant über HTTPS erreichbar machen, z. B. per Reverse Proxy, und diese Adresse in Music Assistant als Basis-URL des Webservers eintragen.
+- **Cover nur über `https://`:** Das Widget lädt nur Cover mit `https://`-Adresse, weil Browser Bilder über `http://` auf einem HTTPS-Dashboard oft blockieren. Sonst erscheint ♪. Damit die Cover aus Music Assistant erscheinen, Music Assistant über HTTPS erreichbar machen, z. B. per Reverse Proxy, und diese Adresse in Music Assistant als Basis-URL des Webservers eintragen. Die eingebauten Playlists haben keine vollständige Bildadresse und zeigen immer ♪.
 - **Fehlermeldungen:** Erscheint *401*, ist das Token falsch oder abgelaufen. Erscheint *400* bei einem Befehl, kennt deine Music-Assistant-Version ihn evtl. anders. Die Befehle deiner Version stehen unter `http://<music-assistant>:8095/api-docs`.
 
 ---

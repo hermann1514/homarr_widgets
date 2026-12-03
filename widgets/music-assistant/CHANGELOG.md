@@ -5,6 +5,11 @@ Alle nennenswerten Änderungen an diesem Widget werden in dieser Datei dokumenti
 Das Format orientiert sich an [Keep a Changelog](https://keepachangelog.com/de/1.1.0/),
 die Versionierung an [Semantic Versioning](https://semver.org/lang/de/).
 
+## [1.1.2] – 2026-12-03
+
+### Behoben
+- Warnung *'Avatar.src' contains an unsafe URL*: Einträge ohne passendes Cover übergeben kein `src` mehr. Auslöser war der leere Wert, nicht `http://` wie unter 1.0.1 beschrieben.
+
 ## [1.1.1] – 2026-11-27
 
 ### Behoben
